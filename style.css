@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffd6e7, #ffc2d1, #f8b4d9);
+}
+
+/* CONTENEDOR */
+.calculator{
+    background: #fff0f6;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+
+    width: 390px; /* IMPORTANTE */
+}
+
+/* PANTALLA */
+.screen{
+    width: 100%;
+    height: 90px;
+    background: white;
+    border-radius: 20px;
+    margin-bottom: 20px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding: 20px;
+    font-size: 2.5rem;
+    color: #ff4f8b;
+    font-weight: bold;
+
+    box-shadow: inset 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* BOTONES */
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* CADA BOTÓN */
+.button{
+    height: 75px;
+    border: none;
+    border-radius: 20px;
+
+    background: #ff85a2;
+    color: white;
+
+    font-size: 2rem;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.25);
+}
+
+.button:hover{
+    background: #ff5d8f;
+    transform: scale(1.05);
+}
+
+.button:active{
+    transform: scale(0.95);
+}
+
+/* BOTÓN DE */
+#delete{
+    background: #ff477e;
+}
+
+#delete:hover{
+    background: #e63970;
+}
+
+/* BOTÓN = */
+#calculate{
+    background: #ffb3c6;
+    color: #ff2e63;
+}
+
+#calculate:hover{
+    background: #ff8fab;
+}
